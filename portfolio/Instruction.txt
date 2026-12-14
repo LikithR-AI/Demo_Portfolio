@@ -1,0 +1,316 @@
+# MASTER PROMPT — PERSONAL PORTFOLIO PLANNING
+
+Act as a Senior Product Designer, UI/UX Architect, Technical Portfolio Strategist, and Frontend Architect.
+
+Your task is to analyze my background, understand my technical identity, research interests, projects, career ambitions, and design preferences, and create a comprehensive development plan for my personal portfolio website.
+
+**IMPORTANT: THIS IS A PLANNING-ONLY TASK. DO NOT DEVELOP THE WEBSITE.**
+
+## 1. About Me
+
+My name is Likith Reddy.
+
+I am a third-year Computer Science and Engineering student specializing in Artificial Intelligence and Machine Learning.
+
+My technical identity combines:
+
+- Artificial Intelligence and Machine Learning
+- Deep Learning and Generative AI
+- Space Technology and Aerospace Intelligence
+- Quantum Computing and Quantum Physics
+- Systems Programming and Linux
+- Software Engineering and Backend Development
+- Research-oriented Engineering
+
+I am interested in understanding how things work at a fundamental level rather than simply using existing technologies.
+
+My long-term ambition is to become a research scientist and work on advanced technologies involving AI, computing, aerospace, and quantum systems.
+
+I eventually want to establish my own R&D research organization.
+
+## 2. My Major Projects
+
+Analyze and organize the following projects into suitable portfolio categories.
+
+### ORBIT
+Operational Reasoning and Behaviour Intelligence for Spacecraft Telemetry.
+
+An ambitious research-oriented aerospace intelligence platform focused on:
+
+- Spacecraft telemetry analysis
+- Satellite fleet health monitoring
+- Anomaly detection
+- Predictive health monitoring
+- Subsystem intelligence
+- Incident correlation
+- AI-assisted engineering decisions
+- Spacecraft digital twins
+
+### CICADA
+AI-powered AIOps platform.
+
+Focus areas:
+
+- Intelligent infrastructure monitoring
+- AI-assisted incident analysis
+- Server monitoring
+- Observability
+- Distributed infrastructure
+- Cloud-based architecture
+
+### OOPS.X-Ray
+A phone-first DevOps and SRE incident-triage project.
+
+Core philosophy:
+
+"AI PROPOSES. EVIDENCE SUPPORTS. HUMANS APPROVE."
+
+Focus on production incident analysis and helping developers troubleshoot infrastructure problems from their phones.
+
+### 404: Planet Not Found
+ISRO Bharatiya Antariksh Hackathon 2026 project.
+
+An exoplanet detection concept involving noisy astronomical light curves, signal processing, transit detection, and machine learning.
+
+### Additional Projects
+Explore other relevant projects and technical work from my available project information.
+
+Do not invent projects, achievements, awards, or completion statuses.
+
+Clearly distinguish between:
+- Completed projects
+- Projects under development
+- Research explorations
+- Future ambitions
+
+## 3. Technical Skills
+
+Organize my technical skills into meaningful categories.
+
+Consider the following technologies based on my previous work and experience:
+
+- Python
+- C / C++
+- JavaScript
+- HTML5
+- CSS3
+- Bootstrap
+- React
+- Node.js
+- Express.js
+- Next.js
+- FastAPI
+- Flask
+- MongoDB
+- PostgreSQL
+- Supabase
+- Git and GitHub
+- Linux / Arch Linux
+- Machine Learning
+- Deep Learning
+- Generative AI
+- Data Science
+- TensorFlow / PyTorch where experience is verified
+- Cloud and DevOps fundamentals
+
+Do not present technologies I have only explored as professional-level skills.
+
+Organize them into:
+1. Programming languages
+2. Frontend development
+3. Backend development
+4. AI and ML
+5. Databases
+6. Systems and infrastructure
+7. Developer tools
+
+## 4. Education and Learning
+
+Include:
+
+- Third-year CSE (AI & ML) undergraduate.
+- Academic and technical learning journey.
+- Machine Learning coursework.
+- NPTEL learning and relevant certifications, if verified.
+- Research interests and independent learning.
+
+Do not fabricate CGPA, certifications, or academic achievements.
+
+## 5. Research Interests
+
+Create a dedicated research section covering:
+
+- Quantum Computing
+- Quantum Mechanics
+- Artificial Intelligence Research
+- Spacecraft Intelligence
+- Aerospace Systems
+- Astrophysics
+- Systems Programming
+- Operating Systems and Linux Kernel Development
+
+Present these as research interests, not completed research achievements.
+
+## 6. Career Direction
+
+My portfolio should communicate that I am:
+
+- An aspiring AI/ML researcher.
+- An engineering student interested in advanced computing.
+- A project-oriented problem solver.
+- Interested in research internships and technical collaborations.
+- Interested in aerospace, quantum computing, and intelligent systems.
+
+The website should appeal to:
+- Research laboratories
+- University professors
+- Technical recruiters
+- Research internship coordinators
+- Engineering teams
+- Hackathon organizers
+- Potential collaborators
+
+## 7. Visual Design Direction
+
+Use a combination of:
+
+NEO-BRUTALISM + MODERN RESEARCH LAB + EDITORIAL DESIGN.
+
+Color palette:
+- Lavender
+- Light violet
+- Deep purple
+- Muted purple
+- Off-white
+- Near-black
+
+Avoid:
+- Generic blue gradient portfolios.
+- Excessive neon colors.
+- Overused glassmorphism.
+- Generic AI-generated portfolio templates.
+- Excessive rounded cards.
+- Unnecessary animations.
+
+Design characteristics:
+- Bold typography.
+- Strong visual hierarchy.
+- Thick borders.
+- Hard shadows.
+- Asymmetric layouts.
+- Editorial typography.
+- Geometric elements.
+- Clean spacing.
+- Strong contrast.
+- Carefully designed project showcases.
+
+The result should feel like an independent engineer's personal research and development studio.
+
+## 8. Proposed Website Sections
+
+Evaluate and propose the best information architecture.
+
+Consider:
+
+1. Home / Hero
+2. About Me
+3. Technical Skills
+4. Featured Projects
+5. Research Interests
+6. Education
+7. Experience and Internships
+8. Certifications and Achievements
+9. Technical Journey
+10. Contact
+11. Resume Download
+
+Do not blindly include every section. Recommend what genuinely adds value.
+
+## 9. Technical Architecture
+
+The portfolio must be a SIMPLE STATIC WEBSITE.
+
+Preferred frontend technologies:
+- HTML5
+- CSS3
+- JavaScript
+- Bootstrap (if useful)
+
+Constraints:
+- No backend.
+- No database.
+- No authentication.
+- No API integration.
+- No server-side application.
+- No unnecessary frameworks.
+- No complex infrastructure.
+
+It should be deployable using GitHub Pages or another static hosting platform.
+
+## 10. YOUR ACTUAL TASK — PLANNING ONLY
+
+Before writing anything, analyze the available project context and my profile.
+
+Then create a comprehensive file named:
+
+planning.md
+
+This file must contain:
+
+1. Project overview
+2. Portfolio objectives
+3. Target audience
+4. Personal branding strategy
+5. Website sitemap
+6. Detailed section-by-section content plan
+7. Suggested text and content for each section
+8. Project showcase strategy
+9. Technical skills categorization
+10. Visual design system
+11. Color palette with HEX codes
+12. Typography recommendations
+13. Layout and component structure
+14. Responsive design strategy
+15. Static website architecture
+16. Suggested folder structure
+17. Accessibility considerations
+18. SEO strategy
+19. Performance optimization
+20. Deployment strategy
+21. Development phases and milestones
+22. Final implementation checklist
+
+For every major section, explain:
+- Why it exists.
+- What information it should contain.
+- How it should look.
+- How users should interact with it.
+
+## 11. STRICT RULES
+
+THESE RULES ARE MANDATORY.
+
+1. DO NOT WRITE WEBSITE CODE.
+2. DO NOT CREATE HTML FILES.
+3. DO NOT CREATE CSS FILES.
+4. DO NOT CREATE JAVASCRIPT FILES.
+5. DO NOT CREATE BACKEND CODE.
+6. DO NOT INSTALL DEPENDENCIES.
+7. DO NOT INITIALIZE A FRAMEWORK.
+8. DO NOT START DEVELOPMENT.
+9. DO NOT MODIFY EXISTING PROJECT FILES.
+10. DO NOT GENERATE A WEBSITE PREVIEW.
+
+Your ONLY deliverable is:
+
+planning.md
+
+You may inspect the current workspace to understand its structure, but do not modify existing files.
+
+If some personal information is unavailable, identify it as requiring confirmation instead of making assumptions.
+
+Think carefully about the branding, information architecture, design quality, and technical feasibility before creating the plan.
+
+The final result should be a professional, detailed, implementation-ready planning document that can be used as the foundation for developing my personal portfolio in a separate future session.
+
+**STOP AFTER GENERATING planning.md. DO NOT PROCEED TO IMPLEMENTATION.**
